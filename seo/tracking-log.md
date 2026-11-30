@@ -62,7 +62,7 @@ Use the approved weekday theme rotation in `seo/strategy.md` rather than queryin
 - `state_before`: Q9 `WAITING_HUMAN`; substantive lane `BLOCKED_UNSAFE_STATE`
 - `state_after`: Q9 `WAITING_HUMAN`; substantive lane `BLOCKED_UNSAFE_STATE`
 - `reason_code`: `Q11_GOVERNANCE_EVIDENCE_ADVANCED_REPORT_ONLY`
-- `pr_url`: https://github.com/sauravexodus/sauravexodus.github.io/pull/184
+- `pr_url`: https://github.com/sauravexodus/sauravexodus.github.io/pull/184; release record https://github.com/sauravexodus/sauravexodus.github.io/pull/185
 - `head_sha`: `02abfd31994c14d5cbdb3b39afd40e8c456c32f0`; squash merge `d47eaf1e2f476a7708e5c2e97fd7d94f283135a0`
 - `preview`: `n/a` — report-only change; matching Pages run `46399444924` and six production markers verified
 - `checks`: deterministic scorer, 10 tests, exact six-file allowlist, 21 Markdown tables/4,238 rows, JSON/XML/HTML/JSON-LD/internal links, one raw row, five indeterminate AI rows, local HTTP smoke, security/unsafe-markup scans, CodeRabbit exact-head review, matching Pages success, and six cache-busted production markers all passed
