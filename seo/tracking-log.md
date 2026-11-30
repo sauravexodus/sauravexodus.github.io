@@ -25,7 +25,7 @@ Use the approved weekday theme rotation in `seo/strategy.md` rather than queryin
 ---
 ## 2026-11-30 — Weekday visibility loop (Monday fractional CTO Dubai/UAE)
 
-- **Status:** `REPORT_ONLY_PR_REVIEW_PENDING`; Q9 item state `WAITING_HUMAN`; substantive lane `BLOCKED_UNSAFE_STATE`; public-route decision `REPEAT_CONFIRMATION`; Q11 research decision `EVIDENCE_ADVANCED_MONITOR_ONLY`.
+- **Status:** `REPORT_ONLY_MERGED_PAGES_VERIFIED`; Q9 item state `WAITING_HUMAN`; substantive lane `BLOCKED_UNSAFE_STATE`; public-route decision `REPEAT_CONFIRMATION`; Q11 research decision `EVIDENCE_ADVANCED_MONITOR_ONLY`.
 - **State before → after:** `WAITING_HUMAN / BLOCKED_UNSAFE_STATE` → `WAITING_HUMAN / BLOCKED_UNSAFE_STATE`.
 - **Reason code:** `Q11_GOVERNANCE_EVIDENCE_ADVANCED_REPORT_ONLY` — all five discovery ladders were indeterminate, the regional canonical and review-only acceptance artifact remain the consolidation boundary, and a current NIST draft strengthens Q11's future enterprise-risk vocabulary without authorizing selection or drafting.
 
@@ -36,6 +36,7 @@ Use the approved weekday theme rotation in `seo/strategy.md` rather than queryin
 - PR #123's frozen head and squash-merge trees remain byte-identical at `a906721cae483a2426bb332216c1ce4f015dc712`; its four public release files remain unchanged against current `master`; cache-busted production requests returned HTTP 200 with the article, blog card, registry, and sitemap markers live.
 - `seo/strategy.md` still records Q9 as `DRAFT PR #123 — WAITING HUMAN APPROVAL`; no approval was inferred, no substantive item was selected, and Q10 was not opened.
 - Release-record PR #183 final head `10b4d75710dcfc98e983aec61357b025e34e3c48` was squash-merged as `35d0b8a52e4490e990d7cc2ca39c05d9e65b8a2e`. Today's collector commit `1526838cf628ce96d0c52ac5eb1ffae34d686af1` has successful Pages run `46376358798`.
+- Report PR #184 final head `02abfd31994c14d5cbdb3b39afd40e8c456c32f0` received CodeRabbit's substantive exact-head review with minimal risk and no actionable comments, then squash-merged as `d47eaf1e2f476a7708e5c2e97fd7d94f283135a0`. Matching Pages run `46399444924` succeeded, and cache-busted AI, competitor, industry, recurring-action, trend-opportunity, and tracking pages returned HTTP 200 with row-specific markers.
 
 ### Current collector and visibility evidence
 
@@ -56,15 +57,15 @@ Use the approved weekday theme rotation in `seo/strategy.md` rather than queryin
 
 ### Structured run state
 
-- `status`: `REPORT_ONLY_PR_REVIEW_PENDING`
+- `status`: `REPORT_ONLY_MERGED_PAGES_VERIFIED`
 - `item_id`: `Q9`
 - `state_before`: Q9 `WAITING_HUMAN`; substantive lane `BLOCKED_UNSAFE_STATE`
 - `state_after`: Q9 `WAITING_HUMAN`; substantive lane `BLOCKED_UNSAFE_STATE`
 - `reason_code`: `Q11_GOVERNANCE_EVIDENCE_ADVANCED_REPORT_ONLY`
-- `pr_url`: https://github.com/sauravexodus/sauravexodus.github.io/pull/184
-- `head_sha`: recorded in the final PR body after the PR-number update; a follow-up release-record PR must persist the reviewed report head and merge/deployment facts
-- `preview`: `n/a` — report-only change; production verification pending
-- `checks`: local final-head validation pending after the PR-number update; independent review pending
+- `pr_url`: https://github.com/sauravexodus/sauravexodus.github.io/pull/184; release record https://github.com/sauravexodus/sauravexodus.github.io/pull/185
+- `head_sha`: `02abfd31994c14d5cbdb3b39afd40e8c456c32f0`; squash merge `d47eaf1e2f476a7708e5c2e97fd7d94f283135a0`
+- `preview`: `n/a` — report-only change; matching Pages run `46399444924` and six production markers verified
+- `checks`: deterministic scorer, 10 tests, exact six-file allowlist, 21 Markdown tables/4,238 rows, JSON/XML/HTML/JSON-LD/internal links, one raw row, five indeterminate AI rows, local HTTP smoke, security/unsafe-markup scans, CodeRabbit exact-head review, matching Pages success, and six cache-busted production markers all passed
 - `cadence_state`: open since 2026-10-21 13:02:46 UTC; cadence expiry cannot repair the missing interactive Q9 approval/release decision
 - `next_action`: Sourav interactively reconciles Q9's exact frozen release trail; cron does not select Q10
 - `next_attempt_at`: `2026-12-07`
