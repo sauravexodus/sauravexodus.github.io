@@ -23,6 +23,61 @@ Use the approved weekday theme rotation in `seo/strategy.md` rather than queryin
 - (plus the primary keyword of every published post in blog/posts.json)
 
 ---
+## 2026-11-30 — Weekday visibility loop (Monday fractional CTO Dubai/UAE)
+
+- **Status:** `REPORT_ONLY_DRAFT`; Q9 item state `WAITING_HUMAN`; substantive lane `BLOCKED_UNSAFE_STATE`; public-route decision `REPEAT_CONFIRMATION`; Q11 research decision `EVIDENCE_ADVANCED_MONITOR_ONLY`.
+- **State before → after:** `WAITING_HUMAN / BLOCKED_UNSAFE_STATE` → `WAITING_HUMAN / BLOCKED_UNSAFE_STATE`.
+- **Reason code:** `Q11_GOVERNANCE_EVIDENCE_ADVANCED_REPORT_ONLY` — all five discovery ladders were indeterminate, the regional canonical and review-only acceptance artifact remain the consolidation boundary, and a current NIST draft strengthens Q11's future enterprise-risk vocabulary without authorizing selection or drafting.
+
+### Reconciliation
+
+- Fetched `origin/master` through the control checkout and refreshed the clean dedicated cron worktree at `1526838cf628ce96d0c52ac5eb1ffae34d686af1`; the control checkout was not switched, reset, stashed, discarded, or written.
+- No open pull request existed before this report lane, and all four remote `editorial/*` branches map to merged editorial PRs rather than duplicate candidates.
+- PR #123's frozen head and squash-merge trees remain byte-identical at `a906721cae483a2426bb332216c1ce4f015dc712`; its four public release files remain unchanged against current `master`; cache-busted production requests returned HTTP 200 with the article, blog card, registry, and sitemap markers live.
+- `seo/strategy.md` still records Q9 as `DRAFT PR #123 — WAITING HUMAN APPROVAL`; no approval was inferred, no substantive item was selected, and Q10 was not opened.
+- Release-record PR #183 final head `10b4d75710dcfc98e983aec61357b025e34e3c48` was squash-merged as `35d0b8a52e4490e990d7cc2ca39c05d9e65b8a2e`. Today's collector commit `1526838cf628ce96d0c52ac5eb1ffae34d686af1` has successful Pages run `46376358798`.
+
+### Current collector and visibility evidence
+
+- Read the authenticated 2026-11-30 collector record before research: 0 clicks, 14 impressions, 0% CTR, average position 10.64, 0 sampled topical non-brand queries, 11/11 tracked routes and metadata healthy, all SEO assets healthy, homepage mobile performance 99, blog 99, fractional guide 100, CaaS 98, minimum tracked accessibility 83, and SEO 100. Every sampled query row is a Sourav/Saurav-name variant, including one Finland row. The collector was not rerun; the raw file remains at one authoritative row for today.
+- Queried all five tracked fractional-CTO prompts across DuckDuckGo HTML, Brave, Bing RSS, Google, and separate Google `site:` surfaces. Exact reproducible URLs for all five surfaces and every prompt are recorded in `reports/visibility/ai-visibility-weekly.md`.
+- All five prompt ladders are `Indeterminate / not scored`. DuckDuckGo returned HTTP 202 challenge content and Brave HTTP 429 verification content throughout. Bing RSS lost intent into Amazon cards (10 cards/4 hostnames), K2 Medical training (8/1), Excel (10/9), YouTube/OBS (10/2), or Hijri-date cards (10/2 hostnames in one publisher ecosystem). Google ordinary and site requests exposed no extractable external cards or usable result counts.
+- Separate Google `site:souravchandra.com` checks exposed zero extractable external links and no usable result-count field. For every prompt, site result, indexed-page count, and expected fractional-guide presence are unavailable rather than negative. Route HTTP and metadata checks prove availability, not Google indexation.
+- Five new AI-report rows are explicitly `Indeterminate / not scored`. The benchmark scorer is rerun without rerunning the collector; ordinary search and indeterminate rows remain outside AI-answer rates, and no duplicate raw metric sample is retained.
+
+### Source, Q11, and information-gain review
+
+- Direct-source refresh: all 22 maintained fractional-CTO, official, ecosystem, and canonical requests returned HTTP 200 at current destinations. Hub71 recovered from the prior HTTP 403 verification page and again serves its ecosystem homepage directly. The reachable packet still repeats decision ownership, readiness, roadmaps, risks, architecture, first-period deliverables, reporting, hiring/vendor actions, and handover/transition already represented in the regional guide or review-only acceptance card.
+- Q11 monitor-only evidence improved. The maintained board/first-period packet remains reachable, and NIST published SP 800-221 Rev. 1 as an initial public draft on October 22, 2026. It updates enterprise ICT-risk governance and portfolio-integration vocabulary; comments remain open through December 7, 2026. Use it as dated governance context, not a fractional-CTO KPI list, certification, compliance conclusion, universal threshold, or bounded Q11 attempt.
+- Lifecycle preflight shifted selectively. Rémi Gélibert's current Dubai fractional-CTO page returned HTTP 200 and repeats roadmap, team, investor-readiness, and operating fields. A Freelance Radar listing returned HTTP 503, and a current-looking Fractional Dubai article search result resolved to HTTP 404. The live commercial page is attributed discovery only; the failed routes are not citation-ready.
+- Decision: `REPEAT_CONFIRMATION`. Preserve `/blog/fractional-cto-dubai-uae-guide.html` and the review-only acceptance-card boundary. Do not create city, AI-startup, readiness, first-period, board-reporting, contract, handover, transition, annual, provider-price, or vacancy-derived routes from this pass.
+- Q11 research decision: `EVIDENCE_ADVANCED_MONITOR_ONLY`. Preserve a future artifact as `decision → risk → runway → owner → next action`. This observation does not count as a bounded Q11 queue evidence attempt while Q9 blocks the lane and Q10 remains next in rotation.
+- This pass changes reports only. No article, index, registry, sitemap, title, metadata, schema, CTA, offer, price, compliance interpretation, credential, public source interpretation, dependency, workflow, or runtime byte changes.
+
+### Structured run state
+
+- `status`: `REPORT_ONLY_DRAFT`
+- `item_id`: `Q9`
+- `state_before`: Q9 `WAITING_HUMAN`; substantive lane `BLOCKED_UNSAFE_STATE`
+- `state_after`: Q9 `WAITING_HUMAN`; substantive lane `BLOCKED_UNSAFE_STATE`
+- `reason_code`: `Q11_GOVERNANCE_EVIDENCE_ADVANCED_REPORT_ONLY`
+- `pr_url`: pending
+- `head_sha`: recorded in the final PR body after the PR-number update; a follow-up release-record PR must persist the reviewed report head and merge/deployment facts
+- `preview`: `n/a` — report-only change; production verification pending
+- `checks`: pending final-head validation and independent review
+- `cadence_state`: open since 2026-10-21 13:02:46 UTC; cadence expiry cannot repair the missing interactive Q9 approval/release decision
+- `next_action`: Sourav interactively reconciles Q9's exact frozen release trail; cron does not select Q10
+- `next_attempt_at`: `2026-12-07`
+
+### Actions for the next publish/review cycle
+
+1. Sourav must interactively reconcile Q9 against PR #123's exact frozen head, byte-identical merge tree, review artifact, matching Pages run, and live route. Until that release trail is explicit, keep Q9 `WAITING_HUMAN`, keep the substantive lane `BLOCKED_UNSAFE_STATE`, and do not select Q10.
+2. Preserve the regional fractional-CTO canonical and review-only acceptance-card scope. Today's five prompt ladders are indeterminate, and current authenticated GSC still contains 0 sampled topical non-brand queries.
+3. Keep Q11 monitor-only and retain NIST SP 800-221 Rev. 1 as a dated draft governance source. Do not convert enterprise-risk vocabulary or provider examples into a fractional-CTO KPI template, compliance claim, universal threshold, price, outcome, or service promise.
+4. Restore Hub71 only for its actual ecosystem-page role, retain the live practitioner page as attributed discovery, and exclude the HTTP 503/404 routes. Recheck identity, final URL, title, transport, lifecycle, substantive content, relevance, and exact claim support before any approved edit.
+
+---
+
 ## 2026-11-27 — Weekday visibility loop (Friday non-technical founder/dev agency)
 
 - **Status:** `REPORT_ONLY_MERGED_PAGES_VERIFIED`; Q9 item state `WAITING_HUMAN`; substantive lane `BLOCKED_UNSAFE_STATE`; public-route decision `REPEAT_CONFIRMATION`; Q10 research decision `EVIDENCE_ADVANCED_MONITOR_ONLY`.
