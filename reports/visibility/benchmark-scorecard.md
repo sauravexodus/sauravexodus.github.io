@@ -2132,3 +2132,18 @@
 | 2026-12-15 | 30d | serp_top20_coverage | Tracked SERP queries with Sourav in top 20 | n/a | 5% | 12% | Blocked | n/a | Competitor/SERP scan not yet recorded | Need source data before benchmarking |
 | 2026-12-15 | 90d | serp_top10_coverage | Tracked SERP queries with Sourav in top 10 | n/a | 6% | 15% | Blocked | n/a | Competitor/SERP scan not yet recorded | Need source data before benchmarking |
 | 2026-12-15 | 30d | source_gap_closure | Repeated competitor/source gaps closed | n/a | 3 | 6 | Blocked | n/a | Trend/source-gap action tracker not yet recorded | Need source data before benchmarking |
+| 2026-12-16 | 30d | gsc_impressions_7d | Google impressions / trailing 7d | 5 | 300 | 750 | Behind | -295 | 2026-12-09→2026-12-15 | Prioritize growth action |
+| 2026-12-16 | 30d | gsc_clicks_7d | Google clicks / trailing 7d | 0 | 8 | 20 | Behind | -8 | 2026-12-09→2026-12-15 | Prioritize growth action |
+| 2026-12-16 | 30d | gsc_ctr | Google CTR | 0.0% | 1.5% | 3.0% | Behind | -1.5% | Weighted by impressions | Prioritize growth action |
+| 2026-12-16 | 30d | gsc_avg_position | Google average position | 10.20 | 50 | 30 | Stretch | 39.80 | Weighted by impressions | Protect and compound |
+| 2026-12-16 | 30d | nonbrand_query_count | Non-brand queries with impressions | 0 | 12 | 30 | Behind | -12 | Excludes Sourav/name-navigation variants from sampled GSC rows | Prioritize growth action |
+| 2026-12-16 | 30d | technical_route_coverage | Live sitemap routes HTTP 200 | 100.0% | 100% | 100% | Stretch | 0.0% | 11/11 routes HTTP 200 | Protect and compound |
+| 2026-12-16 | 30d | metadata_coverage | Pages with title/meta/canonical/JSON-LD/no noindex | 100.0% | 100% | 100% | Stretch | 0.0% | 11/11 routes metadata OK | Protect and compound |
+| 2026-12-16 | 30d | pagespeed_mobile_home | Homepage mobile PageSpeed performance | 100 | 90 | 95 | Stretch | 10 | OK | Protect and compound |
+| 2026-12-16 | 30d | pagespeed_seo | PageSpeed SEO score | 100 | 100 | 100 | Stretch | 0 | Minimum across tracked URLs | Protect and compound |
+| 2026-12-16 | 30d | pagespeed_accessibility | PageSpeed accessibility score | 83 | 95 | 100 | Watch | -12 | Minimum across tracked URLs | Nudge with targeted optimization |
+| 2026-12-16 | 30d | ai_mention_rate | AI/GEO mention rate across tracked prompts | n/a | 5% | 10% | Blocked | n/a | No determinate AI-answer rows; 40 non-AI-answer/indeterminate excluded from newest 40 rows | Need source data before benchmarking |
+| 2026-12-16 | 30d | ai_citation_rate | AI/GEO citation rate across tracked prompts | n/a | 2% | 5% | Blocked | n/a | No determinate AI-answer rows; 40 non-AI-answer/indeterminate excluded from newest 40 rows | Need source data before benchmarking |
+| 2026-12-16 | 30d | serp_top20_coverage | Tracked SERP queries with Sourav in top 20 | n/a | 5% | 12% | Blocked | n/a | Competitor/SERP scan not yet recorded | Need source data before benchmarking |
+| 2026-12-16 | 90d | serp_top10_coverage | Tracked SERP queries with Sourav in top 10 | n/a | 6% | 15% | Blocked | n/a | Competitor/SERP scan not yet recorded | Need source data before benchmarking |
+| 2026-12-16 | 30d | source_gap_closure | Repeated competitor/source gaps closed | n/a | 3 | 6 | Blocked | n/a | Trend/source-gap action tracker not yet recorded | Need source data before benchmarking |
