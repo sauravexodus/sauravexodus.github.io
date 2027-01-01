@@ -634,3 +634,7 @@
 | 2026-12-31 | /blog/ | OK | 99 | 1.7 s | 0 | 0 ms | 92 | 83 | Monitor |
 | 2026-12-31 | /blog/fractional-cto-dubai-uae-guide.html | OK | 99 | 1.7 s | 0 | 0 ms | 100 | 85 | Monitor |
 | 2026-12-31 | /blog/cto-as-a-service-dubai.html | ERROR+SYNTHETIC |  | fetch 56ms |  | bytes 18709 |  |  | Enable PageSpeed API quota; monitor synthetic fetch trend |
+| 2027-01-01 | / | OK | 100 | 1.5 s | 0.004 | 0 ms | 100 | 96 | Monitor |
+| 2027-01-01 | /blog/ | OK | 99 | 1.7 s | 0.018 | 0 ms | 100 | 83 | Monitor |
+| 2027-01-01 | /blog/fractional-cto-dubai-uae-guide.html | OK | 99 | 1.7 s | 0 | 0 ms | 100 | 85 | Monitor |
+| 2027-01-01 | /blog/cto-as-a-service-dubai.html | OK | 99 | 1.7 s | 0 | 0 ms | 100 | 86 | Monitor |
